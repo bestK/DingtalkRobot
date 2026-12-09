@@ -12,7 +12,6 @@ import static com.domain.pro.util.MapFactory.of;
 
 /**
  * Created by KAI on 2017/11/15.
- * 14979305+bestK@users.noreply.github.com
  */
 public class DingtalkRobotUtil {
     private final static String URL = "https://oapi.dingtalk.com/robot/send?access_token=YOUR_TOKEN"
